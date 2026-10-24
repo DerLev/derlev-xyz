@@ -188,7 +188,7 @@
         },
         "sameAs": [
           {{ range $key, $value := .Params.links }}
-          {{ printf "%s%s" (index site.Data.socials $key).href (string $value) }},
+          {{ printf "%s%s" (index hugo.Data.socials $key).href (string $value) }},
           {{ end }}
         ]
       }

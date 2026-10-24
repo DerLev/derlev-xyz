@@ -33,7 +33,7 @@
   <h3 class="!mb-0">Commit</h3>
   <p class="text-text-500 italic">The last commit that changed some content</p>
   {{- $disallowedPages := slice "/tags/" "/blog/" "/authors/" -}}
-  {{ range first 1 (where site.AllPages.ByLastmod.Reverse "RelPermalink" "not in" $disallowedPages) }}
+  {{ range first 1 (where site.Pages.ByLastmod.Reverse "RelPermalink" "not in" $disallowedPages) }}
   <table class="!table-fixed !mb-0">
     {{ $pagesWithGit := where .Site.RegularPages ".GitInfo" "!=" nil }}
     {{ if $pagesWithGit }}
