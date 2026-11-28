@@ -465,7 +465,7 @@ Now Let's edit `/etc/nftables.conf` and put in some rules:
 
 {{< file "config" "nftables.conf" >}}
 
-```text
+```nftables
 #!/usr/sbin/nft -f
 
 flush ruleset

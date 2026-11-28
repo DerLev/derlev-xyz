@@ -20,6 +20,9 @@
 /* KeywordPseudo */ .chroma .kp { @apply text-purple-400; }
 /* KeywordReserved */ .chroma .kr { @apply text-purple-400; }
 /* KeywordType */ .chroma .kt { @apply text-purple-400; }
+/* Verdicts */
+.chroma .k.accept, .chroma .accept { @apply text-green-400; }
+.chroma .k.drop, .chroma .drop, .chroma .k.reject, .chroma .reject { @apply text-red-400; }
 /* Name */ .chroma .n {  }
 /* NameAttribute */ .chroma .na { @apply text-blue-300; }
 /* NameBuiltin */ .chroma .nb {  }
